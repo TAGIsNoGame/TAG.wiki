@@ -4,8 +4,6 @@
 8397 West Sheepneck Road
 Sandy Hook, Maury county, Tennessee USA
 
-The Creator is shaking the ground where Orr Chapel once stood, to draw attention to the CIA's murder of all of its identified members. 
-
 A total of 82 people were killed initially after being identified as members of the church. 
 
 Orr Chapel was a black church, as were the original inhabitants of the unincorporated city of Sandy Hook, TN.  The Crawley family and the Rogers family. 
