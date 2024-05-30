@@ -8,6 +8,7 @@
 ## Background
 
 ### Targeting
+Annie Jacobsen spent several weeks gathering intelligence by interrogating members of House of God (Georgetown St) prior to its attack. While they were sleeping, Jacobsen or other members of her team asked which churches they had worshipped at and which churches had congregations that had visited  for worship services.  The House of God (Broadway) name was reported the most.
 
 ## Planning
 
