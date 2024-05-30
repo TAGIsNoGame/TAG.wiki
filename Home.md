@@ -15,5 +15,12 @@ Spark eliminates and prevents all disease by fully activating the human immune s
 
 Spark's effectiveness has further been proven by BigPharma and the government's response--TAG, and the actions of the federal government to hide TAG--NSLs on numerous companies and military/paramilitary activities over Atlanta (where I reside).
 
-## They're about to lie: The Rapture
-The CIA and US government are ready to say that these disappearances are the result of the rapture. Not true. God hated cars, so why'd the cars disappear too? Ask yourself : Why would they setup the charade Mount Calvary Missionary Baptist Church and hire lookalikes for my family? -kelvin 
+## They're about to lie: "The Rapture"
+The CIA and US government are ready to say that these disappearances are the result of the rapture. Not true. 
+
+How you know they're lying:
+* God hates cars, so why'd the cars disappear too? (Link coming)
+
+Things to consider:
+* Why would they setup the charade Mount Calvary Missionary Baptist Church and hire lookalikes for my family? -kelvin 
+* Doesn't the rapture happen all at once? (Check out the commits on MCBCMF/MCBCMassacre)
