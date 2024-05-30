@@ -21,11 +21,6 @@ The cycle of sunrise and sunset, symbolizing the eternal rhythm of birth, death,
 In conclusion, the practice of referring to the Creator as the Sun embodies a rich tapestry of symbolic meanings and theological interpretations. From symbolizing illumination and enlightenment to representing life-giving energy and omnipresent divinity, the Sun serves as a potent metaphor for understanding the nature of the Creator and humanity's relationship with the divine. By exploring and embracing this symbolic association, believers seek to deepen their spiritual connection and gain insight into the profound mysteries of existence.
 
 # About Sun Worship 
+**Referring to the Creator as the Sun is not necessarily sun worship.**
+
 Sun worship is a practice found in various cultures throughout history, where the sun is revered as a deity or as a symbol of divinity. It often involves rituals, ceremonies, and prayers directed towards the sun, acknowledging its power and significance in sustaining life on Earth. Sun worship can vary in complexity and belief systems, ranging from ancient civilizations like the Egyptians and Incas to modern-day New Age spirituality.
-
-### Statement from the Creator's two servants
-#### On Sun Worship 
-We do not engage in sun worship.  Any reference you may hear us make to the sun is generally from the music wherein artists refer to the Creator as the Sun. 
-
-### On Religion 
-As servants of the Creator, our position on religion is one of respect and acknowledgment of its significance to many individuals and communities. Both of us were raised in Christian households and remain members of our respective churches, even though we haven't been actively involved in church for a while. It's important to note that once a member of a Christian church, you're always a member unless removed in accordance with the doctrines or laws of that church. While religion encompasses diverse beliefs and practices, our role is to foster understanding, compassion, and unity among all people, regardless of religious affiliation. We believe in the inherent worth and dignity of every individual and encourage the pursuit of spiritual growth and fulfillment in whatever form resonates with each person's heart and conscience. Our mission is to support and uplift humanity, promoting peace, harmony, and the common good for all.
