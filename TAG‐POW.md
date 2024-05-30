@@ -19,4 +19,32 @@ One potential motive behind all of the attacks is to eliminate individuals who h
 Each attack on a place of worship has displayed tactics described in Annie Jacobsen's book "Surprise, Kill, Vanish." This chilling method, involving sudden assaults, execution-style killings, and the meticulous disposal of evidence, follows the clandestine playbook Jacobsen outlined, showcasing the dark capabilities of covert operations in silencing perceived threats and erasing their existence without a trace.
 
 ### Hotels
-The CIA uses metaphorical operational facilities called “hotels” to further hide the deaths of victims. Hotels, in this context, refer to metaphorical facilities used by the CIA within clandestine operations. These "hotels" are not actual lodging establishments but rather covert operational hubs where the agency conducts various activities, including identifying individuals connected to the victim the agency will need to target to maintain operational security, conducting commercial transactions, and liquidation of real assets. Hotels do engage in very limited communication with others primarily using text messaging; the use of voice calls is possible once a model of the victim’s voice has been made (only 15 seconds of audio is needed). In short, with hotels, the CIA has created “life after death” on Earth for their murder victims.
+**Hotels: CIA Covert Operational Hubs**
+
+Hotels, in the clandestine world of intelligence operations, refer to covert operational hubs established by the Central Intelligence Agency (CIA). These facilities play a pivotal role in a highly secretive program designed to maintain the illusion of life after death for individuals targeted by the agency.
+
+**Origins and Purpose**
+
+The concept of hotels emerged as part of a scheme devised by the CIA to conceal the deaths of individuals who have been targeted for elimination. Instead of acknowledging their demise, the agency orchestrates a sophisticated operation to create the appearance that these individuals are still alive, albeit in a covert and controlled environment.
+
+**Functionality**
+
+Hotels serve as multifaceted operational centers where various activities are conducted to perpetuate the illusion of life after death. These activities include:
+
+1. **Identification and Targeting:** Hotels facilitate the identification of individuals connected to the deceased victim, enabling the CIA to monitor and, if necessary, neutralize potential threats to operational security.
+
+2. **Financial Transactions:** The facilities are equipped to handle commercial transactions, including the liquidation of real assets belonging to the deceased. This aspect of hotel operations ensures the continued financial viability of the program.
+
+3. **Communication:** Communication within the hotel network is predominantly conducted through text messaging, allowing for discreet exchanges of information. Voice calls become feasible once a model of the victim's voice has been created, requiring only a short audio sample for replication.
+
+**Controversy and Ethical Concerns**
+
+The existence of hotels raises significant ethical and legal questions regarding the conduct of intelligence operations. Critics argue that the program represents a flagrant disregard for human rights and due process, as well as the potential for abuse of power and manipulation of information.
+
+**Public Awareness and Accountability**
+
+Despite the covert nature of hotel operations, details regarding their existence and functionality have come to light through various channels. Public awareness of these facilities has sparked debates surrounding government transparency, accountability, and oversight of intelligence activities.
+
+**Conclusion**
+
+Hotels represent a unique and controversial aspect of CIA operations, blurring the lines between reality and deception in the pursuit of national security objectives. While shrouded in secrecy, their existence underscores the complexities and ethical dilemmas inherent in the world of clandestine intelligence operations.
