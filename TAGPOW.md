@@ -17,3 +17,5 @@ One potential motive behind all of the attacks is to eliminate individuals who h
 
 ## "Surprise, Kill, Vanish"
 Each attack on a place of worship has displayed tactics described in Annie Jacobsen's book "Surprise, Kill, Vanish." This chilling method, involving sudden assaults, execution-style killings, and the meticulous disposal of evidence, follows the clandestine playbook Jacobsen outlined, showcasing the dark capabilities of covert operations in silencing perceived threats and erasing their existence without a trace.
+
+
