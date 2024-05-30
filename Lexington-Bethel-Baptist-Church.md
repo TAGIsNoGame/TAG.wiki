@@ -23,7 +23,7 @@ On Saturday the operatives were transported to Lexington on a CIA-owned charter 
 Taylor established and stayed in constant communication with Jacobsen throughout the initial assault, then provided periodic updates throughout the day until the team departed the church's property.
 
 ### Surprise
-As the morning services progressed, the tranquility was shattered. Just after noon, armed men swarmed the church. Every door and window of the sanctuary was blocked, trapping the unsuspecting congregation inside. Panic ensued as worshippers realized they were caught in a nightmare.
+As the morning services continued, the peace was shattered. Shortly after noon, armed individuals descended upon the church, blocking every entrance and exit, leaving the unsuspecting congregation trapped inside. Panic ensued as worshippers realized they were in a dire situation.
 
 Desperate cries for help echoed through the church. Congregants dialed 911, seeking help. None arrived due to the [[FBI & CIA's Emergency Services Interruption Tactic|Emergency Services Interruption Tactic]]. 
 
