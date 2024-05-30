@@ -43,7 +43,7 @@ The body disposal tactics utilized in this attack are being withheld at this tim
 
 The vehicles belonging to the congregants were driven away by operatives or loaded onto car haulers, their VINs changed, and then sold or given away, further erasing any trace of the victims.
 
-The CIA developed a scheme during the initial phases of TAG to hide its death toll that is referred to as "hotels." A [[metaphorical hotel|TAG-POW#hotels]] is constructed in the name of each adult victim the operatives are able to ascertain the identity of to keep the victim "alive" after their physical death. 
+The CIA developed a scheme during the initial phases of TAG to hide its death toll that is referred to as "hotels." A [[metaphorical hotel|https://github.com/TAGIsNoGame/TAG/wiki/TAG%E2%80%90POW#hotels]] is constructed in the name of each adult victim the operatives are able to ascertain the identity of to keep the victim "alive" after their physical death. 
 
 ## Aftermath 
 The general public remains unaware of the true events, as more than 400 people simply vanished.
