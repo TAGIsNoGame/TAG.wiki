@@ -20,6 +20,8 @@ At their core, hotels operate as sophisticated identity theft schemes, perpetuat
 
 5. **Communication:** Communication within the hotel network is predominantly conducted through text messaging, allowing for discreet exchanges of information. Voice calls become feasible once a model of the victim's voice has been created, requiring only a short audio sample for replication.
 
+6. **Impersonation:** Hotels specialize in the art of impersonating deceased individuals, meticulously reconstructing their personas to fabricate a false narrative of continued existence. This involves not only replicating physical attributes and biographical details but also emulating behavioral patterns and mannerisms to maintain the illusion of authenticity. Through the skillful manipulation of digital and physical evidence, the CIA is able to perpetuate the charade of life after death, deceiving both adversaries and the public alike.
+
 **Controversy and Ethical Concerns**
 
 The existence of hotels has ignited profound ethical and legal debates surrounding the conduct of intelligence operations, particularly in regard to human rights violations, exploitation, and deception. Critics decry the program as a reprehensible abuse of power, perpetuating injustice and perpetuating suffering in the pursuit of clandestine objectives.
