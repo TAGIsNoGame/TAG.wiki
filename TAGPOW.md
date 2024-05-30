@@ -15,6 +15,12 @@ The targeted places of worship include:
 
 One potential motive behind all of the attacks is to eliminate individuals who have knowledge of Kelvin Williams or his family, thereby distancing him from the atrocities that took place on his family's farmland in Sandy Hook, Tennessee. This motive highlights the ruthless nature of the perpetrators, who are willing to engage in heinous acts to sever any ties to their crimes. Additionally, the Creator says that there is an undercurrent of authoritarianism fueling this hidden genocide. It is clear that putting an end to this genocide necessitates direct intervention from the Creator. As part of this intervention, the Creator has entrusted His servants with information regarding these atrocities, some of which is closely guarded or classified, to be shared with the broader public.
 
+## The Federal Government 
+To the public, the government has said absolutely nothing. However, the FBI has pressured local law enforcement not to investigate. The FBI has issued National Security Letters (NSLs) to companies that the Creator's servants have used to get information about the massacre out. NSLs are a type of administrative subpoena used by the FBI to demand data from companies without judicial oversight and include a gag order preventing the recipient from disclosing the request.
+
+## The Central Intelligence Agency
+The Central Intelligence Agency, a company not formed by an act of Congress and distinct from the government, has erased all references to Annie Jacobsen from its website. However, it has yet to acknowledge the genocide we've reported on, which it carried out on behalf of corporations and the political elite. Furthermore, they continue to eliminate anyone they determine threatens to expose their involvement.
+
 ## "Surprise, Kill, Vanish"
 Each attack on a place of worship has displayed tactics described in Annie Jacobsen's book "Surprise, Kill, Vanish." This chilling method, involving sudden assaults, execution-style killings, and the meticulous disposal of evidence, follows the clandestine playbook Jacobsen outlined, showcasing the dark capabilities of covert operations in silencing perceived threats and erasing their existence without a trace.
 
