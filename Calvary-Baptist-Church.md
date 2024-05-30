@@ -28,8 +28,6 @@ Taylor had an operative attend the morning worship session to provide him with i
 
 Taylor established and stayed in constant communication with Jacobsen throughout the initial assault, then provided periodic updates throughout the day until the team departed the church's property.
 
-The attack on Calvary Baptist Church displayed tactics described in Annie Jacobsen's book "Surprise, Kill, Vanish." This chilling method, involving sudden assaults, execution-style killings, and the meticulous disposal of evidence, follows the clandestine playbook Jacobsen outlined, showcasing the dark capabilities of covert operations in silencing perceived threats and erasing their existence without a trace.
-
 ### Surprise
 The congregation was already midway through their Sunday morning worship session when Taylor and operatives burst into the sanctuary. Armed men immediately took positions at all exits and windows, blocking every possible escape route. Some of the congregants who attempted to flee were shot by the operatives. Meanwhile, a small team of operatives conducted searches of the rest of the church's property, including the daycare and preschool areas.
 
