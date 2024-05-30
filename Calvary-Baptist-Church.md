@@ -43,7 +43,7 @@ The body disposal tactics utilized in this attack are being withheld at this tim
 
 The vehicles belonging to the congregants were driven away by operatives or loaded onto car haulers, their VINs changed, and then sold or given away, further erasing any trace of the victims.
 
-The CIA uses metaphorical operational facilities called “hotels” to further hide the deaths of victims. Hotels, in this context, refer to metaphorical facilities used by the CIA within clandestine operations. These "hotels" are not actual lodging establishments but rather covert operational hubs where the agency conducts various activities, including identifying individuals connected to the victim the agency will need to target to maintain operational security, conducting commercial transactions, and liquidation of real assets. Hotels do engage in very limited communication with others primarily using text messaging; the use of voice calls is possible once a model of the victim’s voice has been made (only 15 seconds of audio is needed). In short, with hotels, the CIA has created “life after death” on Earth for their murder victims.
+The CIA developed a scheme during the initial phases of TAG to hide its death toll that is referred to as "hotels." A [[metaphorical hotel|TAG-POW#hotels]] is constructed in the name of each adult victim the operatives are able to ascertain the identity of to keep the victim "alive" after their physical death. 
 
 ## Aftermath 
 The general public remains unaware of the true events, as more than 400 people simply vanished.
