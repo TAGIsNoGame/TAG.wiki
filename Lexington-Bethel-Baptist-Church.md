@@ -17,9 +17,7 @@ The CIA sent their traveling gospel choir to the church to perform surveillance 
 To confirm the observations of their traveling choir, the CIA, at Jacobsen's direction, sent at least two operatives posing as visitors to a Sunday morning worship session in the month preceding the attack.
 
 ### Operatives
-Annie Jacobsen tasked "Danny Taylor" with recruiting a new team of approximately 50 black males from around metro-Atlanta, specifically Clayton County. According to the Creator, Jacobsen, Taylor, and their team utilized the CIA's sleep interrogation practices aforementioned; however, the pool of possible recruits had been previously identified by the CIA as individuals who had the propensity to kill without provocation or other characteristics that made them suitable candidates. Those selected for the operation were later given roles with tasks they would be responsible for during the assault.
-
-The use of black males was a requirement of Jacobsen's, intended to meet the planned narrative of a retaliatory attack for the assault on Mount Calvary Baptist Church, which the CIA planned to attribute to a white separatist group.
+Annie Jacobsen tasked "Danny Taylor" with recruiting a new team of approximately 50 black males from around metro-Atlanta, specifically Clayton County. According to the Creator, Jacobsen, Taylor, and their team utilized the [[Hypnos Infiltration Tactic|]] to ensure each recruit would be able to complete the mission. 
 
 ## Attack
 On Saturday the operatives were transported to Lexington on a CIA-owned charter bus and provided lodging at a local hotel. On the day of the attack, the operatives departed the hotel around 11:30 am, while en-route to the church they were provided no background on the target, just that everyone had to die. Firearms and ammunition were distributed to each of the operatives while gathered outside the church. 
