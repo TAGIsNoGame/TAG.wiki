@@ -1,7 +1,7 @@
 > [!WARNING]
 > The places of worship listed here should be avoided. These locations have been compromised and hold fake services with the intent to harm anyone who visits them, as part of a cover-up of ongoing massacres. There is a significant risk of death associated with contacting any of these churches, and online contact is strongly discouraged. We strongly advise against contacting or affiliating with these places of worship. Recent events indicate that individuals who contact or are affiliated with these places may be targeted and attacked. Regardless of any list, always pray for guidance regarding any place of worship.
 
-### The American Genocide
+# The American Genocide - Places of Worship 
 These massacres are each part of a series of coordinated attacks on places of worship (POWs) during The American Genocide (TAG), known as TAG-POW attacks. It commenced with the massacre at Mount Calvary Baptist Church, 4742 Todds Road, Lexington, Kentucky, on April 2, 2023. Subsequently, the CIA has carried out several more attacks at places of worship directly or indirectly linked to Mount Calvary Baptist Church. These incidents have predominantly transpired in Kentucky.
 
 The targeted places of worship include:
