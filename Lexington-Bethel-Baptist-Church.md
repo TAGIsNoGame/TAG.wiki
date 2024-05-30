@@ -22,9 +22,7 @@ Annie Jacobsen tasked "Danny Taylor" with recruiting a new team of approximately
 The use of black males was a requirement of Jacobsen's, intended to meet the planned narrative of a retaliatory attack for the assault on Mount Calvary Baptist Church, which the CIA planned to attribute to a white separatist group.
 
 ## Attack
-The operatives arranged their own transportation, many carpooling as instructed, and arrived in the Lexington metro area on the night before the attack. On the morning of the attack, beginning around 11 a.m., the operatives met outside the church. Firearms and ammunition were distributed to each of the operatives while gathered outside.
-
-Taylor had an operative attend the morning worship session to provide him with information about the congregation and the service proceedings. Taylor and his operatives inside were in constant communication using text messaging.
+On Saturday the operatives were transported to Lexington on a CIA-owned charter bus and provided lodging at a local hotel. On the day of the attack, the operatives departed the hotel around 11:30 am, while en-route to the church they were provided no background on the target, just that everyone had to die. Firearms and ammunition were distributed to each of the operatives while gathered outside the church. 
 
 Taylor established and stayed in constant communication with Jacobsen throughout the initial assault, then provided periodic updates throughout the day until the team departed the church's property.
 
