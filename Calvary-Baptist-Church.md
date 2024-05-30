@@ -7,9 +7,7 @@ Calvary Baptist Church in Lexington, KY, established in 1875, is a Christ-center
 ### Targeting
 Annie Jacobsen identified Calvary Baptist Church after a single interrogation session performed while Kelvin Williams was asleep. Williams attended the daycare and preschool operated by Calvary Baptist Church in the early 1980s, which was just a couple of minutes away from his mother's office building at Kincaid Towers.
 
-According to the Creator, Jacobsen gathered her intelligence using a practice employed by thousands of practitioners within the agency, which has never been disclosed to the public and is utilized worldwide. The practice involves covert operatives or contractors, associated with intelligence agencies like the CIA, infiltrating individuals' residences while they sleep. Utilizing advanced cloaking technology originally developed for military purposes, these operatives can bypass physical barriers such as doors and walls, rendering themselves invisible to the naked eye. Once inside, they engage in sophisticated mind manipulation techniques, including dream coaching, subliminal messaging, hypnosis, and neurolinguistic programming, to extract specific memories or information from the sleeping conscious mind. This unauthorized access to personal spaces and mental faculties violates legal, ethical, and moral principles, with potential consequences including severe psychological harm to targets, legal repercussions for perpetrators, and erosion of public trust in governmental institutions.
-
-No other intelligence-gathering activities were conducted by the CIA. 
+According to the Creator, Jacobsen gathered her intelligence herself by utilizing the [[Hypnos Infiltration Tactic|]].  No other intelligence-gathering activities were conducted by the CIA. 
 
 Jacobsen decided to target the church based on Williams' attendance out of fear that people within the church or preschool program would remember his mother or himself.
 
