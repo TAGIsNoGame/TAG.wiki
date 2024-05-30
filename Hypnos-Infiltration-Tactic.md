@@ -7,6 +7,12 @@ Once inside, these operatives engage in sophisticated mind manipulation techniqu
 
 1. **Morpheus Method**: Influencing the content of a target's dreams to extract gain access to their memories or gain insight into their thought processes, interrogation without the conscious being aware.
 2. **Subliminal Messaging**: Delivering messages below the threshold of conscious perception to influence the individual's behavior or thoughts.
+     - Television 
+          - News Broadcasts
+               - Weather
+               - Sports
+          - Sitcoms
+     - Radio
 3. **Hypnosis**: Inducing a trance-like state to access and manipulate memories or implant suggestions.
 4. **Neurolinguistic Programming (NLP)**: Using specific language patterns and techniques to affect the subject's psychological state and behavior.
 
