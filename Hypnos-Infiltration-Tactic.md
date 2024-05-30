@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> The name of this tactic is not the name used by the CIA. The details of this tactic are based on the observations of the Creator and His servants. (This article is still in development.)
+> The CIA, among others, term this approach as a specific method known as [insert name here]. The intricacies of this method are derived from the observations made by the Creator and His servants, and may deviate from the standard procedure.
 
 This tactic involves a highly controversial and secretive practice employed by covert operatives or contractors associated with intelligence agencies such as the CIA. Thousands of operatives utilize this method globally, although it has never been disclosed to the public. The tactic involves infiltrating individuals' residences while they sleep, using advanced cloaking technology originally developed for military purposes. This technology allows operatives to bypass (pass through) physical barriers like doors and walls, while rendering themselves invisible to the naked eye.
 
