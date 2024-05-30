@@ -1,4 +1,4 @@
-# Mother's Day Massacre at Calvary Baptist Church 
+# The Massacre at Calvary Baptist Church 
 Calvary Baptist Church, located in Lexington, Kentucky, a predominantly white congregation, was the site of a horrific massacre on Mother's Day, May 12, 2024. The church became the target of a meticulously planned and executed attack, resulting in the deaths of everyone in attendance, with the perpetrators disappearing without a trace. 
 
 ## Background
