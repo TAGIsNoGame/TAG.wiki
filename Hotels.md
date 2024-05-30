@@ -16,6 +16,10 @@ At their core, hotels operate as sophisticated identity theft schemes, perpetuat
 
 3. **Concealment of Atrocities:** Hotels play a crucial role in concealing the grim realities of TAG by obscuring the true extent of the death toll and masking the atrocities committed during this dark period. By fabricating the continued existence of targeted individuals, the program seeks to mitigate public awareness and scrutiny of the genocide.
 
+4. **Identification and Targeting:** Hotels facilitate the identification of individuals connected to the deceased victim, enabling the CIA to monitor and neutralize potential threats to operational security.
+
+5. **Communication:** Communication within the hotel network is predominantly conducted through text messaging, allowing for discreet exchanges of information. Voice calls become feasible once a model of the victim's voice has been created, requiring only a short audio sample for replication.
+
 **Controversy and Ethical Concerns**
 
 The existence of hotels has ignited profound ethical and legal debates surrounding the conduct of intelligence operations, particularly in regard to human rights violations, exploitation, and deception. Critics decry the program as a reprehensible abuse of power, perpetuating injustice and perpetuating suffering in the pursuit of clandestine objectives.
