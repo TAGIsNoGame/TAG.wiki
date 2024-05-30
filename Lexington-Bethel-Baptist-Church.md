@@ -7,7 +7,7 @@ Lexington Bethel Baptist Church, located in Lexington, KY, is a historic church 
 The church is the neighboring church to Mount Calvary Baptist Church located just yards away from each other.
 
 ### Targeting
-Annie Jacobsen identified Lexington Bethel Baptist as a potential threat after its pastor and several staff members visited Mount Calvary Missionary Baptist Church, Inc. (MCMBCI), a facade established by the CIA and occupying the property of Mount Calvary Baptist Church at 4742 Todds Road in Lexington. Their concern arose from observing unusual activity, particularly a significant increase in funeral services. Operatives on-site, impersonating Rev. Dr. Felix G. Williams III and other church personnel, reported their visit to Jacobsen.
+Annie Jacobsen identified Lexington Bethel Baptist as a potential threat after its pastor and several staff members visited Mount Calvary Missionary Baptist Church, Inc., a facade established by the CIA and occupying the property of Mount Calvary Baptist Church at 4742 Todds Road in Lexington. Their concern arose from observing unusual activity, particularly a significant increase in funeral services. Operatives on-site, impersonating Rev. Dr. Felix G. Williams III and other church personnel, reported their visit to Jacobsen.
 
 Jacobsen decided to target the church based on the fact that the neighboring church knew the clergy and staff of Mount Calvary Baptist Church, knew the operatives they met were impersonators and had noticed the significantly deteriorated condition of the sanctuary. 
 
