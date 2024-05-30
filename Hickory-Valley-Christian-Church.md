@@ -80,19 +80,9 @@ The attack on Hickory Valley Christian Church displayed tactics described in Ann
 
 The congregation was already midway through their Sunday morning worship session when the operatives burst into the sanctuary. Armed men immediately took positions at all exits and windows, blocking every possible escape route. Some of the congregants who attempted to flee were shot by the operatives. Meanwhile, smaller teams of operatives conducted searches of the rest of the church building and the adjacent Hamilton Heights Christian Academy. During the search of the school, they found a female teacher who was not a member of the church nor religious; she had been hired for her teaching abilities and was at the school preparing for the next day's class. She was forcibly taken back to the sanctuary to join the rest of the terrified congregation.
 
-
-
-#### 911 Disconnected
-
-
-
 Many congregants called 911 from their mobile phones, describing the horrific scene. They were told help was on the way, but none realized they were speaking with CIA operatives instead of Hamilton County’s 911 center (PSAP). The use of the Cell on Wheels ensured that all cellular calls were intercepted and redirected to CIA operatives who placated the callers. The placated congregants anxiously waited for police and didn’t mount a counter offensive which they would have likely won. 
 
-
-
 ### Kill
-
-
 
 The sanctuary descended into chaos as skirmishes broke out between the congregants and the operatives as congregants realized the danger they were in. Once inside, several chainsaws were given to the inmates, who were ordered to behead everyone in attendance. However, many congregants were attacked with the chainsaws during the ensuing melee. As the operatives began to establish control, they started forcibly taking members of the congregation to the back of the church for beheading. Mothers who had been honored earlier in the service were now horrified as their children were pulled away from them to be murdered. The method of execution was brutal and deliberate: beheading with chainsaws, Jacobsen’s preferred method for such operations. This grisly method had been used in each of the attacks she led or managed.
 
