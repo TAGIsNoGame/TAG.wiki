@@ -29,23 +29,21 @@ Taylor had an operative attend the morning worship session to provide him with i
 Taylor established and stayed in constant communication with Jacobsen throughout the initial assault, then provided periodic updates throughout the day until the team departed the church's property.
 
 ### Surprise
-The congregation was already midway through their Sunday morning worship session when Taylor and operatives burst into the sanctuary. Armed men immediately took positions at all exits and windows, blocking every possible escape route. Some of the congregants who attempted to flee were shot by the operatives. Meanwhile, a small team of operatives conducted searches of the rest of the church's property, including the daycare and preschool areas.
+As the morning services progressed, the tranquility was shattered. Just after noon, armed men swarmed the church. Every door and window of the sanctuary was blocked, trapping the unsuspecting congregation inside. Panic ensued as worshippers realized they were caught in a nightmare.
 
-Many congregants called 911 from their mobile phones, describing the horrific scene. They were told help was on the way, but none realized they were speaking with CIA operatives instead of Lexington-Fayette County’s Public Safety Answering Point (PSAP)—a centralized facility responsible for answering and routing emergency calls--due to the [[FBI & CIA's Emergency Services Interruption Tactic|Emergency Services Interruption Tactic]]. The congregants anxiously waited for police and didn’t mount a counter-offensive, which they would have likely won.
+Desperate cries for help echoed through the church. Congregants dialed 911, seeking help. None arrived due to the [[FBI & CIA's Emergency Services Interruption Tactic|Emergency Services Interruption Tactic]]. 
 
 ### Kill
-The sanctuary descended into chaos as skirmishes broke out between the congregants and the operatives as congregants realized the danger they were in.
-
-Congregants were forcibly separated from one another and taken to be shot. The operatives were not all skilled with firearms handling and had been provided little or no training on executions. Groups of congregants were assembled and shot haphazardly, many succumbing to their gunshot wounds hours later under a pile of those already dead. Some were found still alive when the cleanup process began and were shot again, not all were fatal gunshots. Some died hours later from blood loss.
+Inside the sanctuary, chaos reigned. Congregants were accosted, beaten, and forced to disrobe. The firing squad executed them in groups using shots directly to the head, with the barrel pressed to the temple. 
 
 ### Vanish
-The body disposal tactics utilized in this attack are being withheld at this time.
+The bodies were partially dismembered and the torsos chemically cremated in the baptismal. The legs, which are the only usable meat on a human body, were loaded onto a truck and delivered to a meat processing facility. After minimal processing, cut to hide the fact they were human legs, they were shipped to a Primus Labs. 
 
-The vehicles belonging to the congregants were driven away by operatives or loaded onto car haulers, their VINs changed, and then sold or given away, further erasing any trace of the victims.
+The vehicles belonging to the congregants were driven away by operatives or loaded onto car haulers, their VINs changed, and then sold or given away, further erasing any trace of the victims. Almost every vehicle was driven back to Riverdale, Georgia. 
 
 The CIA developed a scheme during the initial phases of TAG to hide its death toll that is referred to as "hotels." A [[metaphorical hotel|https://github.com/TAGIsNoGame/TAG/wiki/TAG%E2%80%90POW#hotels]] is constructed in the name of each adult victim the operatives are able to ascertain the identity of to keep the victim "alive" after their physical death. 
 
 ## Aftermath 
-The general public remains unaware of the true events, as more than 400 people simply vanished.
+The general public remains unaware of the true events, as more than 250 people simply vanished.
 
 To the public, the government has said absolutely nothing. However, the CIA and FBI have pressured local law enforcement not to investigate. The FBI has issued National Security Letters (NSLs) to companies that the Creator's servants have used to get information about the massacre out. NSLs are a type of administrative subpoena used by the FBI to demand data from companies without judicial oversight and include a gag order preventing the recipient from disclosing the request.
