@@ -9,6 +9,7 @@ Once inside, these operatives engage in sophisticated mind manipulation techniqu
 2. **Subliminal Messaging**: Delivering messages below the threshold of conscious perception to influence the individual's behavior or thoughts.
 3. **Hypnosis**: Inducing a trance-like state to access and manipulate memories or implant suggestions.
 4. **Neurolinguistic Programming (NLP)**: Using specific language patterns and techniques to affect the subject's psychological state and behavior.
+5. **Interrogation**: Gaining access to the subjects's memories or thought patterns without the conscious being aware. 
 
 This unauthorized access to personal spaces and mental faculties violates numerous legal, ethical, and moral principles. The potential consequences of such actions include:
 
