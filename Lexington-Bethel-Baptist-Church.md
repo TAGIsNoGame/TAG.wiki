@@ -14,8 +14,6 @@ Jacobsen decided to target the church based on the fact that the neighboring chu
 ## Planning
 The CIA sent their traveling gospel choir to the church to perform surveillance of a Sunday morning congregation to obtain an estimate on attendance, try to identify any security personnel or individuals who could be difficult to handle, and observe the worship service to help plan the best time to attack and the manpower needed to overwhelm and take control of the congregation in the surprise phase of the assault.
 
-To confirm the observations of their traveling choir, the CIA, at Jacobsen's direction, sent at least two operatives posing as visitors to a Sunday morning worship session in the month preceding the attack.
-
 ### Operatives
 Annie Jacobsen tasked "Danny Taylor" with recruiting a new team of approximately 50 black males from around metro-Atlanta, specifically Clayton County. According to the Creator, Jacobsen, Taylor, and their team utilized the [[Hypnos Infiltration Tactic|]] to ensure each recruit would be able to complete the mission. 
 
