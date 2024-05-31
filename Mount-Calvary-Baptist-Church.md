@@ -1,3 +1,33 @@
+# Mount Calvary Baptist Church 
+Mount Calvary Baptist Church, located at 4742 Todds Road in Lexington, Kentucky, a predominantly Black congregation, was the site of a horrific massacre on April 2nd, 2023. The church became the target of a meticulously planned and executed attack, resulting in the deaths of everyone in attendance. The perpetrators disappeared without a trace, and the general public remains unaware of the true events, as 127 people simply vanished.
+
+Mount Calvary Baptist Church was the first massacre of a seated congregation in world history. Attempts to hide the massacre by the CIA resulted in several other massacres of congregations and continued acts of violence at the CIA-occupied church.
+
+## Background
+Mount Calvary Baptist Church is a historic African American church that was over 125 years old with an active membership. At the time of the massacre, the Rev. Dr. Felix G. Williams, III had been the pastor for over 40 years. The church is the lifelong church of Kelvin Eugene Williams, one of the Creator's two servants. Kelvin is also the cousin of the pastor.
+
+## Targeting
+Annie Jacobsen learned of the church in 2018 while utilizing the [[Hypnos Infiltration Tactic|]] on Kelvin Williams, his mother Patricia Ann Crawley-Rogers Williams and his younger sister, Katrina Renee Duvall-Torrain in their respective homes.
+
+Jacobsen targeted the church after the Sandy Hook Massacre out of fear that Kelvin would return to his church family to prove the CIA was impersonating members of his family through the CIA's [[hotel scheme|Hotels]]. Kelvin's family was known by the clergy and some members at the church even after years after moving away.
+
+## Planning
+The CIA sent their traveling gospel choir to Mount Calvary Baptist Church to perform surveillance of a Sunday morning congregation to obtain an estimate of attendance, identify any security personnel or individuals who might be difficult to handle, and observe the worship service to help plan the best time to attack and the manpower needed to overwhelm and take control of the congregation during the surprise phase of the assault. The newly formed choir visited, and performed, in the month leading up to the attack.
+
+To confirm the observations of their traveling choir, the CIA, at Jacobsen's direction, sent at least two sets of visitors to Sunday morning worship sessions at Mount Calvary on two separate occasions.
+
+## Operatives
+Annie Jacobsen assembled a new team comprising approximately 60 white males from across the southeastern United States. According to the Creator, Jacobsen and her team employed the [[Hypnos Infiltration Tactic|]] to validate or enhance the newly recruited men's proficiency in executing the attack operation.
+
+## Execution
+The operatives arranged their own transportation, many carpooling as instructed, and began arriving in the Lexington metro area on the night before the attack. Operatives were provided lodging. On the morning of the attack, beginning around 11 am, the operatives assembled at the hotel and boarded a CIA-owned charter bus. The bus departed the hotel en route to the church around noon. The bus arrived at the church and parked on Pricetown Road which runs alongside the church.
+
+Jacobsen had attended the morning worship session herself and orchestrated everything from her cell phone by messaging colleagues, including the Director of the CIA, and certain operatives.
+
+The [[Emergency Services Interruption Tactic|]] tactic was initiated just before the bus arrived on the church's property at Jacobsen's direction.
+
+After disembarking, several shotguns along with two chainsaws, were distributed to select operatives; others were provided with materials to perform their assigned roles.
+***
 > [!NOTE]
 > This article will soon be replaced with one covering this massacre that conforms with the other TAG-POW entries. 
 
