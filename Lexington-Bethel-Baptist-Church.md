@@ -17,7 +17,7 @@ The CIA sent their traveling gospel choir to the church to perform surveillance 
 ### Operatives
 Annie Jacobsen tasked "Danny Taylor" with recruiting a new team of approximately 50 black males from around metro-Atlanta, specifically Clayton County. According to the Creator, Jacobsen, Taylor, and their team utilized the [[Hypnos Infiltration Tactic|]] to ensure each recruit would be able to complete the mission. 
 
-## Attack
+## Execution 
 On Saturday the operatives were transported to Lexington on a CIA-owned charter bus and provided lodging at a local hotel. On the day of the attack, the operatives departed the hotel around 11:30 am, while en-route to the church they were provided no background on the target, just that everyone had to die. Firearms and ammunition were distributed to each of the operatives while gathered outside the church. 
 
 Taylor established and stayed in constant communication with Jacobsen throughout the initial assault, then provided periodic updates throughout the day until the team departed the church's property.
@@ -31,13 +31,14 @@ Desperate cries for help echoed through the church. Congregants dialed 911, seek
 Inside the sanctuary, chaos reigned. Congregants were accosted, beaten, and forced to disrobe. The firing squad executed them in groups using shots directly to the head, with the barrel pressed to the temple. 
 
 ### Vanish
+#### Body Disposal 
 The bodies were partially dismembered and the torsos chemically cremated in the baptismal. The legs, which are the only usable meat on a human body, were loaded onto a truck and delivered to a meat processing facility. After minimal processing, cut to hide the fact they were human legs, they were shipped to a Primus Labs. 
 
+#### Vehicles 
 The vehicles belonging to the congregants were driven away by operatives or loaded onto car haulers, their VINs changed, and then sold or given away, further erasing any trace of the victims. Almost every vehicle was driven back to Riverdale, Georgia. 
 
-The CIA developed a scheme during the initial phases of TAG to hide its death toll that is referred to as "hotels." A [[metaphorical hotel|https://github.com/TAGIsNoGame/TAG/wiki/TAG%E2%80%90POW#hotels]] is constructed in the name of each adult victim the operatives are able to ascertain the identity of to keep the victim "alive" after their physical death. 
+#### Hotels
+Each victim's death is further obscured by a CIA-devised scheme called "[[Hotels]]." The scheme effectively makes  victims appear "alive" after their murder. 
 
 ## Aftermath 
 The general public remains unaware of the true events, as more than 250 people simply vanished.
-
-To the public, the government has said absolutely nothing. However, the CIA and FBI have pressured local law enforcement not to investigate. The FBI has issued National Security Letters (NSLs) to companies that the Creator's servants have used to get information about the massacre out. NSLs are a type of administrative subpoena used by the FBI to demand data from companies without judicial oversight and include a gag order preventing the recipient from disclosing the request.
