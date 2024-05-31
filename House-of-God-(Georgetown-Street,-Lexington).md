@@ -17,3 +17,19 @@ CIA operatives answering the phone at Mount Calvary didn't know who he was when 
 Jacobsen gathered her intelligence by utilizing the Hypnos Infiltration Tactic on Peter's family members, who were clergy with the House of God. No other intelligence-gathering activities were conducted by the CIA.
 
 Jacobsen decided to target the church based on the family's ability to publicize the disappearances of not only their family member but also a well-known member of the neighborhood, Rev. Dr. Felix G. Williams, III, and everyone else at Mount Calvary. 
+
+**Planning**
+
+The CIA dispatched their traveling gospel choir to the church to conduct surveillance of a Sunday morning congregation. Their objectives included obtaining an estimate of attendance, identifying any security personnel or individuals who might pose a challenge, and observing the worship service to facilitate planning for the optimal timing of the attack and the required manpower to overpower and seize control of the congregation during the surprise phase of the assault.
+
+**Operatives**
+
+Annie Jacobsen assembled a new team comprising approximately 100 white males from across the southeastern United States. According to the Creator, Jacobsen and her team employed the Hypnos Infiltration Tactic to validate or enhance the newly recruited men's proficiency in executing the attack operation.
+
+**Attack**
+
+The operatives arranged their own transportation, with many carpooling as instructed, and arrived in the Lexington metro area on the night before the attack. On the morning of the attack, beginning around 11 a.m., the operatives gathered outside the church. Firearms and ammunition were distributed to some of the operatives while they were assembled outside, along with chainsaws provided to two of the men.
+
+Jacobsen tasked an operative with attending the morning worship session to gather information about the congregation and the service proceedings. Jacobsen and her operatives inside maintained constant communication using text messaging.
+
+The House of God holds its weekly worship session on Saturdays, and it was underway with the pastor delivering his sermon when Jacobsen and the operatives burst into the sanctuary. Jacobsen, using a bullhorn, made several racially derogatory statements and declared that everyone had to die that day. The sanctuary descended into chaos as people attempted to escape, resulting in many congregants being shot and falling to the floor, where they succumbed to their injuries. Numerous fights broke out as churchgoers struggled with operatives in an effort to flee or eject them from the sanctuary. After approximately twenty minutes, the operatives gained control of the sanctuary. Many congregants dialed 911 from their mobile phones to report the horrific scene. Unbeknownst to them, they were speaking with CIA operatives instead of the Lexington-Fayette County’s Public Safety Answering Point (PSAP) due to the FBI and CIA's Emergency Services Interruption Tactic. The congregants anxiously awaited the arrival of the police but did not mount a counter-offensive, a battle they likely would have won.
