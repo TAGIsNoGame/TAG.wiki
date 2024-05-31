@@ -20,7 +20,7 @@ To confirm the observations of their traveling choir, the CIA, at Jacobsen's dir
 Annie Jacobsen assembled a new team comprising approximately 60 white males from across the southeastern United States. According to the Creator, Jacobsen and her team employed the [[Hypnos Infiltration Tactic|]] to validate or enhance the newly recruited men's proficiency in executing the attack operation.
 
 ## Execution
-> "The massacre of Mount Calvary Baptist Church marked the premiere of Jacobsen's Chainsaw Symphony, a composition and orchestration conducted by the then-CIA's Annie Jacobsen, spanning four movements across as many states—an intricate performance only a skilled conductor could orchestrate." -- the Creator.
+> _"The massacre of Mount Calvary Baptist Church marked the premiere of Jacobsen's Chainsaw Symphony, a composition and orchestration conducted by the then-CIA's Annie Jacobsen, spanning four movements across as many states—an intricate performance only a skilled conductor could orchestrate."_ -- the Creator.
 
 The operatives arranged their own transportation, many carpooling as instructed, and began arriving in the Lexington metro area on the night before the attack. Operatives were provided lodging. 
 
