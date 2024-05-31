@@ -27,7 +27,7 @@ The sanctuary became very chaotic as people tried to escape, many from the congr
 
 The operatives had the congregation subdued within about ten minutes. 
 
-Many congregants called 911 from their mobile phones, describing the horrific scene. They were told help was on the way, but none realized they were speaking with CIA operatives instead of Lexington-Fayette County’s Public Safety Answering Point (PSAP)—a centralized facility responsible for answering and routing emergency calls--due to the FBI & CIA's Emergency Services Interruption Tactic. The congregants anxiously waited for police and didn’t mount a counter-offensive, which they would have likely won.
+Many congregants called 911 from their mobile phones, describing the horrific scene. They were told help was on the way, but none realized they were speaking with CIA operatives instead of Lexington-Fayette County’s Public Safety Answering Point (PSAP)—a centralized facility responsible for answering and routing emergency calls--due to the FBI & CIA's [[Emergency Services Interruption Tactic|]]. The congregants anxiously waited for police and didn’t mount a counter-offensive, which they would have likely won.
 
 ### Kill
 Congregants were forcibly separated from one another and taken to the front of the church in the "two by two" manner that Jacobsen demands to the organ or piano, sat on the bench and their heads severed by an operative utilizing a chainsaw.  Some operatives kicked the heads around as if playing soccer.  
@@ -37,7 +37,7 @@ Operatives tasked with body disposal picked up the body parts and loaded them on
 
 The vehicles belonging to the congregants were driven away by operatives or loaded onto car haulers, their VINs changed, and then sold or given away, further erasing any trace of the victims.
 
-The CIA developed a scheme during the initial phases of TAG to hide its death toll that is referred to as "hotels." A metaphorical hotel is constructed in the name of each adult victim the operatives are able to ascertain the identity of to keep the victim "alive" after their physical death.
+Each victim's death is further obscured by a CIA-devised scheme called "[[Hotels]]." The scheme effectively makes  victims appear "alive" after their murder. 
 
 ## Aftermath
 The general public remains unaware of the true events, as more than 300 people simply vanished.
