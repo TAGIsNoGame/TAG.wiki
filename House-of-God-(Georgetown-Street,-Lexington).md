@@ -22,25 +22,28 @@ The CIA dispatched their traveling gospel choir to the church to conduct surveil
 ### Operatives
 Annie Jacobsen assembled a new team comprising approximately 100 white males from across the southeastern United States. According to the Creator, Jacobsen and her team employed the Hypnos Infiltration Tactic to validate or enhance the newly recruited men's proficiency in executing the attack operation.
 
-## Attack
+## Execution 
 The operatives arranged their own transportation, with many carpooling as instructed, and arrived in the Lexington metro area on the night before the attack. On the morning of the attack, beginning around 11 a.m., the operatives gathered outside the church. Firearms and ammunition were distributed to some of the operatives while they were assembled outside, along with chainsaws provided to two of the men.
 
 Jacobsen tasked an operative with attending the morning worship session to gather information about the congregation and the service proceedings. Jacobsen and her operatives inside maintained constant communication using text messaging.
 
-The House of God holds its weekly worship session on Saturdays, and it was underway with the pastor delivering his sermon when Jacobsen and the operatives burst into the sanctuary. Jacobsen, using a bullhorn, made several racially derogatory statements and declared that everyone had to die that day. The sanctuary descended into chaos as people attempted to escape, resulting in many congregants being shot and falling to the floor, where they succumbed to their injuries. Numerous fights broke out as churchgoers struggled with operatives in an effort to flee or eject them from the sanctuary. After approximately twenty minutes, the operatives gained control of the sanctuary. Many congregants dialed 911 from their mobile phones to report the horrific scene. Unbeknownst to them, they were speaking with CIA operatives instead of the Lexington-Fayette County’s Public Safety Answering Point (PSAP) due to the FBI and CIA's Emergency Services Interruption Tactic. The congregants anxiously awaited the arrival of the police but did not mount a counter-offensive, a battle they likely would have won.
+Jacobsen instructed that the utilization of the [[Emergency Services Interruption Tactic|]] begin about 15 minutes prior to launching the assault on the church. 
+
+### Surprise 
+The House of God holds its weekly worship session on Saturdays, and it was underway with the pastor delivering his sermon when Jacobsen and the operatives burst into the sanctuary. Using a bullhorn, Jacobsen made several racially derogatory statements and declared that everyone had to die that day. Chaos erupted as people tried to escape, resulting in many congregants being shot and falling to the floor, succumbing to their injuries. Numerous fights broke out as churchgoers struggled with operatives in an effort to flee or eject them from the sanctuary. After approximately twenty minutes, the operatives gained control of the sanctuary. Many congregants dialed 911 from their mobile phones to report the horrific scene, unaware that they were speaking with CIA operatives instead of Lexington-Fayette County’s Public Safety Answering Point (PSAP) due to the FBI and CIA's [[Emergency Services Interruption Tactic|]]. The congregants anxiously awaited the arrival of the police but did not mount a counter-offensive, a battle they likely would have won.
 
 ### Kill
 Congregants were forcibly separated from one another and taken to the front of the church in the "two by two" manner that Jacobsen demands to the organ or piano, sat on the bench and their heads severed by an operative utilizing a chainsaw.  Some operatives kicked the heads around as if playing soccer.  
 
 ### Vanish
+#### Body Disposal 
 Operatives tasked with body disposal picked up the body parts and loaded them onto a trailer that had been parked in the rear of the church after the assault began. The body parts were transported to and dissolved in Mount Calvary Baptist Church's baptismal.
 
+#### Vehicles 
 The vehicles belonging to the congregants were driven away by operatives or loaded onto car haulers, their VINs changed, and then sold or given away, further erasing any trace of the victims.
 
-The CIA developed a scheme during the initial phases of TAG to hide its death toll that is referred to as "hotels." A metaphorical hotel is constructed in the name of each adult victim the operatives are able to ascertain the identity of to keep the victim "alive" after their physical death.
+#### Life After Death
+Each victim's death is further obscured by a CIA-devised scheme called "[[Hotels]]." The scheme effectively makes  victims appear "alive" after their murder. 
 
 ## Aftermath
 The general public remains unaware of the true events, as more than 300 people simply vanished.
-
-To the public, the government has said absolutely nothing. However, the CIA and FBI have pressured local law enforcement not to investigate. The FBI has issued National Security Letters (NSLs) to companies that the Creator's servants have used to get information about the massacre out. NSLs are a type of administrative subpoena used by the FBI to demand data from companies without judicial oversight and include a gag order preventing the recipient from disclosing the request.
-
