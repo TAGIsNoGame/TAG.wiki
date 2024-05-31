@@ -32,14 +32,14 @@ Many congregants called 911 from their mobile phones, describing the horrific sc
 ### Kill
 Congregants were forcibly separated from one another and taken to the front of the church in the "two by two" manner that Jacobsen demands to the organ or piano, sat on the bench and their heads severed by an operative utilizing a chainsaw.  Some operatives kicked the heads around as if playing soccer.  
 
-## Vanish
-### Body Disposal 
+### Vanish
+#### Body Disposal 
 Operatives tasked with body disposal picked up the body parts and loaded them onto a trailer that had been parked in the rear of the church after the assault began. The body parts were transported to and dissolved in Mount Calvary Baptist Church's baptismal.
 
-### Vehicles 
+#### Vehicles 
 The vehicles belonging to the congregants were driven away by operatives or loaded onto car haulers, their VINs changed, and then sold or given away, further erasing any trace of the victims.
 
-### Life After Death
+#### Life After Death
 Each victim's death is further obscured by a CIA-devised scheme called "[[Hotels]]." The scheme effectively makes  victims appear "alive" after their murder. 
 
 ## Aftermath
