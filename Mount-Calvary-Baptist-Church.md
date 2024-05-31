@@ -1,3 +1,6 @@
+> [!NOTE]
+> This article will soon be replaced with one covering this massacre that conforms with the other TAG-POW entries. 
+
 # The Massacre of Mount Calvary Baptist Church in Lexington, Kentucky
 
 _“A massacre is the killing of a large number of people, especially those who are not involved in any fighting or have no way of defending themselves. A massacre is generally considered to be morally unacceptable, especially when perpetrated by a group of political actors against defenseless victims.”_ - Wikipedia 
