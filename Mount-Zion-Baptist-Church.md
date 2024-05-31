@@ -19,7 +19,7 @@ The CIA sent their traveling gospel choir to Mount Zion Baptist Church to perfor
 To confirm the observations of their traveling choir, the CIA, at Jacobsen's direction, sent at least two sets of visitors to Sunday morning worship sessions at Mount Zion on two separate occasions.
 
 ## Operatives
-Annie Jacobsen assembled a new team of approximately 60 white males from around metro Atlanta. According to the Creator, Jacobsen and her team utilized the CIA's sleep interrogation practices aforementioned; however, the pool of possible recruits had been previously identified by the CIA as individuals who had the propensity to kill without provocation or other characteristics that made them suitable candidates. Those selected for the operation were later given roles with tasks they were responsible for during the assault.
+Annie Jacobsen assembled a new team comprising approximately 60 white males from across the southeastern United States. According to the Creator, Jacobsen and her team employed the Hypnos Infiltration Tactic to validate or enhance the newly recruited men's proficiency in executing the attack operation.
 
 ## Execution 
 The operatives arranged their own transportation, many carpooling as instructed, and began arriving in the Lexington metro area on the night before the attack. On the morning of the attack, beginning around 11 am, the operatives met at a shopping center a short distance away from the church and boarded a CIA-owned charter bus. The bus departed the shopping center en route to the church around noon, with Jacobsen on board. Several shotguns, along with two chainsaws, were distributed to select operatives while in transit; others were provided with materials to perform their assigned roles.
