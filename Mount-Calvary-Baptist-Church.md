@@ -95,15 +95,7 @@ Many in the congregation attempted to call 911 from their mobile phones and thei
 
 Several of the CIA's personnel also attempted to call 911 when they realized they were launching an attack on a congregation during their worship services. 
 
-
-
-A truck with cellular tower radio equipment, called a Cell On Wheels (or COW), was parked in the rear parking lot. It was powered on shortly after arrival at the church, causing mobile devices up to 1.5 miles away to connect to the mobile tower as they would any new tower today they'd encounter as they move around.  
-
-
-
-COWs are deployed and used by mobile network operators to quickly restore service in the event of a catastrophic tower failure. Once deployed and powered up, mobile phones in the area will treat it like any other tower they encounter. Quite simply, if the phone “hears” the tower, it will talk to it. The typical tower covers roughly one-half miles, so when the COW was started mobile phones in the general vicinity treated it like any other tower they would hear along in a typical commute. The COWs were not connected to any cellular network.
-
-The call takers were told for the operation to act as true 911 call takers, act as if they were gathering information, say they were sending help, but otherwise ignore the pleas for it. Two out of the seven call takers have worked in PSAPs as 911 call takers, and provided training to the others. 911 callers from within the sanctuary provided address information, a description of the activity inside the church and call back numbers. They were told emergency services were en-route and hung up on—-something rarely done by actual 911 call takers before first responders arrive.  
+Jacobsen had directed that the utilization of the [[Emergency Services Interruption Tactic|]] begin about ten minutes prior to the bus carrying the operatives arrived at the church.
 
 Inside, the normally peaceful sanctuary became chaotic and terrifying for the congregation almost immediately as the CIA’s personnel acted as instructed.  They raped, pillaged and otherwise terrorized the congregation. Parents did everything to shield their children from the things going on around them. 
 
