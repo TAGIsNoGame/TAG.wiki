@@ -19,16 +19,14 @@ The CIA sent their traveling gospel choir to Mount Zion Baptist Church to perfor
 To confirm the observations of their traveling choir, the CIA, at Jacobsen's direction, sent at least two sets of visitors to Sunday morning worship sessions at Mount Zion on two separate occasions.
 
 ## Operatives
-Annie Jacobsen assembled a new team comprising approximately 60 white males from across the southeastern United States. According to the Creator, Jacobsen and her team employed the Hypnos Infiltration Tactic to validate or enhance the newly recruited men's proficiency in executing the attack operation.
+Annie Jacobsen assembled a new team comprising approximately 60 white males from across the southeastern United States. According to the Creator, Jacobsen and her team employed the [[Hypnos Infiltration Tactic|]] to validate or enhance the newly recruited men's proficiency in executing the attack operation.
 
 ## Execution 
 The operatives arranged their own transportation, many carpooling as instructed, and began arriving in the Lexington metro area on the night before the attack. On the morning of the attack, beginning around 11 am, the operatives met at a shopping center a short distance away from the church and boarded a CIA-owned charter bus. The bus departed the shopping center en route to the church around noon, with Jacobsen on board. Several shotguns, along with two chainsaws, were distributed to select operatives while in transit; others were provided with materials to perform their assigned roles.
 
 Jacobsen had an operative attend the morning worship session to provide her with information about the congregation and the service proceedings. Jacobsen and her operative inside were in constant communication using text messaging.
 
-Jacobsen's tactics to prevent local authorities from responding to 911 calls and to reduce the chances of the congregation forming an organized resistance during the assault were used again. The tactic was initiated just before the bus arrived on the church's property at Jacobsen's direction.
-
-The attack on Mount Zion Baptist Church displayed tactics described in Annie Jacobsen's book "Surprise, Kill, Vanish." This chilling method, involving sudden assaults, execution-style killings, and the meticulous disposal of evidence, follows the clandestine playbook Jacobsen outlined, showcasing the dark capabilities of covert operations in silencing perceived threats and erasing their existence without a trace.
+The [[Emergency Services Interruption Tactic|]] tactic was initiated just before the bus arrived on the church's property at Jacobsen's direction.
 
 ### Surprise
 The congregation was already midway through their Sunday morning worship session when Jacobsen and the operatives burst into the sanctuary. Armed men immediately took positions at all exits and windows, blocking every possible escape route. Some of the congregants who attempted to flee were shot by the operatives. Meanwhile, a small team of operatives conducted searches of the rest of the church building.
