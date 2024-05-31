@@ -20,11 +20,19 @@ To confirm the observations of their traveling choir, the CIA, at Jacobsen's dir
 Annie Jacobsen assembled a new team comprising approximately 60 white males from across the southeastern United States. According to the Creator, Jacobsen and her team employed the [[Hypnos Infiltration Tactic|]] to validate or enhance the newly recruited men's proficiency in executing the attack operation.
 
 ## Execution
-The operatives arranged their own transportation, many carpooling as instructed, and began arriving in the Lexington metro area on the night before the attack. Operatives were provided lodging. On the morning of the attack, beginning around 11 am, the operatives assembled at the hotel and boarded a CIA-owned charter bus. The bus departed the hotel en route to the church around noon. The bus arrived at the church and parked on Pricetown Road which runs alongside the church.
+> "The massacre of Mount Calvary Baptist Church marked the premiere of Jacobsen's Chainsaw Symphony, a composition and orchestration conducted by the then-CIA's Annie Jacobsen, spanning four movements across as many states—an intricate performance only a skilled conductor could orchestrate." -- the Creator.
 
-Jacobsen had attended the morning worship session herself and orchestrated everything from her cell phone by messaging colleagues, including the Director of the CIA, and certain operatives.
+The operatives arranged their own transportation, many carpooling as instructed, and began arriving in the Lexington metro area on the night before the attack. Operatives were provided lodging. 
 
-The [[Emergency Services Interruption Tactic|]] tactic was initiated just before the bus arrived on the church's property at Jacobsen's direction.
+At approximately 1:30 am on the day of the attack, Kelvin was arrested for shoplifting at a Texaco in Riverdale, Georgia. While walking home, he encountered a police officer who questioned and arrested him, leading to his detention at Clayton County Detention Center. Kelvin faced multiple attempts on his life while in custody.
+
+Jacobsen arrived at Mount Calvary Baptist Church around 11:30am to attend the morning worship session. She sat quietly and directed everything from her cell phone by messaging colleagues, including the Director of the CIA, and certain operatives.
+
+At Jacobsen's direction, Kelvin was informed he would be transferred to DeKalb County. During his release process, he encountered only CIA personnel posing as inmates and jail staff. No charges were pressed in Clayton County.  Upon release, he was placed in a DeKalb County Sheriff's SUV.  The DeKalb Sheriff's Deputy along with others inside and outside of the vehicle made attempts on his life, then the Deputy had to make several phone calls to arrange for incarceration--there was no active warrant or legal reason for the pickup and  transfer to DeKalb. 
+
+Upon arrival at the DeKalb County Detention Center, Kelvin requested to use a mobile phone to contact Tracy Thompson of Elizabeth Foundation regarding his dog. Thompson, upon receiving the call, notified Jacobsen that Kelvin was now secured at the detention center. Jacobsen then initiated the  [[Emergency Services Interruption Tactic|]]. 
+
+On the morning of the attack, beginning around 11 am, the operatives assembled at the hotel and boarded a CIA-owned charter bus. The bus departed the hotel en route to the church around noon. The bus arrived at the church and parked on Pricetown Road which runs alongside the church.
 
 After disembarking, several shotguns along with two chainsaws, were distributed to select operatives; others were provided with materials to perform their assigned roles.
 
@@ -49,6 +57,7 @@ The vehicles belonging to the congregants were driven away by operatives or load
 Each victim's death is further obscured by a CIA-devised scheme called "[[Hotels|]]." The scheme effectively makes victims appear "alive" after their murder.
 
 ***
+
 > [!NOTE]
 > This article will soon be replaced with one covering this massacre that conforms with the other TAG-POW entries. 
 
