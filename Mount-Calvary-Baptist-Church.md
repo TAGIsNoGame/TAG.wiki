@@ -29,11 +29,24 @@ The [[Emergency Services Interruption Tactic|]] tactic was initiated just before
 After disembarking, several shotguns along with two chainsaws, were distributed to select operatives; others were provided with materials to perform their assigned roles.
 
 ### Surprise
-The congregation was already midway through their Sunday morning worship session when Jacobsen and the operatives burst into the sanctuary. Armed men immediately took positions at all exits and windows, blocking every possible escape route. Some of the congregants who attempted to flee were shot by the operatives. Meanwhile, a small team of operatives conducted searches of the rest of the church building.
+The congregation was already midway through their Sunday morning worship session and the pastor was delivering the sermon when Jacobsen rose from her seat and walked out.  A few moments later she returned with the operatives and burst into the sanctuary. Armed men immediately took positions at all exits and windows, blocking every possible escape route. Some of the congregants who attempted to flee were shot by the operatives. Meanwhile, a small team of operatives conducted a search of the rest of the church building.
 
 Many congregants called 911 from their mobile phones, describing the horrific scene. They were told help was on the way, but none realized they were speaking with CIA operatives instead of Lexington-Fayette County’s Public Safety Answering Point (PSAP)—a centralized facility responsible for answering and routing emergency calls. The placated congregants anxiously waited for police and didn’t mount a counter-offensive which they would have likely won.
 
 Jacobsen left her operatives and returned to the bus where she waited for the duration of the attack, answering questions from operatives when asked.
+
+### Kill
+The sanctuary descended into chaos as skirmishes broke out between the congregants and the operatives once congregants realized the danger they were in. Several chainsaws were given to the operatives, who were ordered to behead everyone in attendance. As the operatives began to establish control, they started forcibly taking members of the congregation to the front of the church for execution at either the piano or organ. The method of execution was brutal and deliberate: the severing of the head using a chainsaw. This grisly method has been used in each of the attacks Jacobsen led or managed.
+
+### Vanish
+#### Body Disposal 
+Following the massacre, the bodies of the victims were disposed of using the church's baptismal font, which the operatives had added a solution to that made the water within it capable of dissolving a human body, ensuring no physical evidence remained. 
+
+#### Vehicles 
+The vehicles belonging to the congregants were driven away by operatives or loaded onto car haulers, their VINs changed, and then sold or given away, further erasing any trace of the victims.
+
+#### Life After Death 
+Each victim's death is further obscured by a CIA-devised scheme called "[[Hotels|]]." The scheme effectively makes victims appear "alive" after their murder.
 
 ***
 > [!NOTE]
