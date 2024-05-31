@@ -21,17 +21,19 @@ Annie Jacobsen tasked "Danny Taylor" with recruiting a new team of approximately
 
 The use of black males was a requirement of Jacobsen's, intended to meet the planned narrative of a retaliatory attack for the assault on Mount Calvary Baptist Church, which the CIA planned to attribute to a white separatist group.
 
-## Attack
+## Execution 
 The operatives arranged their own transportation, many carpooling as instructed, and arrived in the Lexington metro area on the night before the attack. On the morning of the attack, beginning around 11 a.m., the operatives met outside the church. Firearms and ammunition were distributed to each of the operatives while gathered outside.
 
 Taylor had an operative attend the morning worship session to provide him with information about the congregation and the service proceedings. Taylor and his operatives inside were in constant communication using text messaging.
+
+Taylor directed the utilization of the [[Emergency Services Interruption Tactic|]] begin about five minutes before starting the assault. 
 
 Taylor established and stayed in constant communication with Jacobsen throughout the initial assault, then provided periodic updates throughout the day until the team departed the church's property.
 
 ### Surprise
 The congregation was already midway through their Sunday morning worship session when Taylor and operatives burst into the sanctuary. Armed men immediately took positions at all exits and windows, blocking every possible escape route. Some of the congregants who attempted to flee were shot by the operatives. Meanwhile, a small team of operatives conducted searches of the rest of the church's property, including the daycare and preschool areas.
 
-Many congregants called 911 from their mobile phones, describing the horrific scene. They were told help was on the way, but none realized they were speaking with CIA operatives instead of Lexington-Fayette County’s Public Safety Answering Point (PSAP)—a centralized facility responsible for answering and routing emergency calls--due to the [[FBI & CIA's Emergency Services Interruption Tactic|Emergency Services Interruption Tactic]]. The congregants anxiously waited for police and didn’t mount a counter-offensive, which they would have likely won.
+Many congregants called 911 from their mobile phones, describing the horrific scene. They were told help was on the way, but none realized they were speaking with CIA operatives instead of Lexington-Fayette County’s Public Safety Answering Point (PSAP)—a centralized facility responsible for answering and routing emergency calls--due to the FBI & CIA's [[Emergency Services Interruption Tactic|]]. The congregants anxiously waited for police and didn’t mount a counter-offensive, which they would have likely won.
 
 ### Kill
 The sanctuary descended into chaos as skirmishes broke out between the congregants and the operatives as congregants realized the danger they were in.
@@ -39,13 +41,14 @@ The sanctuary descended into chaos as skirmishes broke out between the congregan
 Congregants were forcibly separated from one another and taken to be shot. The operatives were not all skilled with firearms handling and had been provided little or no training on executions. Groups of congregants were assembled and shot haphazardly, many succumbing to their gunshot wounds hours later under a pile of those already dead. Some were found still alive when the cleanup process began and were shot again, not all were fatal gunshots. Some died hours later from blood loss.
 
 ### Vanish
+#### Body Disposal 
 The body disposal tactics utilized in this attack are being withheld at this time.
 
+#### Vehicles 
 The vehicles belonging to the congregants were driven away by operatives or loaded onto car haulers, their VINs changed, and then sold or given away, further erasing any trace of the victims.
 
-The CIA developed a scheme during the initial phases of TAG to hide its death toll that is referred to as "hotels." A [[metaphorical hotel|https://github.com/TAGIsNoGame/TAG/wiki/TAG%E2%80%90POW#hotels]] is constructed in the name of each adult victim the operatives are able to ascertain the identity of to keep the victim "alive" after their physical death. 
+#### Life After Death
+Each victim's death is further obscured by a CIA-devised scheme called "[[Hotels]]." The scheme effectively makes  victims appear "alive" after their murder. 
 
 ## Aftermath 
 The general public remains unaware of the true events, as more than 400 people simply vanished.
-
-To the public, the government has said absolutely nothing. However, the CIA and FBI have pressured local law enforcement not to investigate. The FBI has issued National Security Letters (NSLs) to companies that the Creator's servants have used to get information about the massacre out. NSLs are a type of administrative subpoena used by the FBI to demand data from companies without judicial oversight and include a gag order preventing the recipient from disclosing the request.
