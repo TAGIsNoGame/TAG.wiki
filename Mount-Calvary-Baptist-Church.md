@@ -59,7 +59,7 @@ Each victim's death is further obscured by a CIA-devised scheme called "[[Hotels
 ***
 
 > [!NOTE]
-> This article will soon be replaced with one covering this massacre that conforms with the other TAG-POW entries. 
+> Below is the original wiki article. It's being replaced. 
 
 # The Massacre of Mount Calvary Baptist Church in Lexington, Kentucky
 
