@@ -1,3 +1,6 @@
+> [!NOTE]
+> Humans and objects as large as full-size SUVs can be cloaked with secret technology **in use today** by the US Government, US Military and CIA. 
+
 ### Microwave Cloaking
 
 **Microwave cloaking** is a field of technology and research focused on rendering objects invisible or undetectable to microwave radiation. This type of cloaking leverages advanced materials and engineering principles to manipulate electromagnetic waves in the microwave spectrum, which typically ranges from 1 GHz to 300 GHz.
