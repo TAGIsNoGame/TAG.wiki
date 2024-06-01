@@ -16,7 +16,10 @@ The targeted places of worship include:
 - Hickory Valley Christian Church, Chattanooga, Tennessee
 - Calvary Baptist Church, Lexington, Kentucky
 
-One potential motive behind all of the attacks is to eliminate individuals who have knowledge of Kelvin Williams or his family, thereby distancing him from the atrocities that took place on his family's farmland in Sandy Hook, Tennessee. This motive highlights the ruthless nature of the perpetrators, who are willing to engage in heinous acts to sever any ties to their crimes. 
+## Motivation 
+Some apparent motives behind all the attacks are to eliminate individuals who have knowledge of Kelvin Eugene Williams or his family, especially Patricia Ann Crawley-Rogers Williams. The CIA and federal government aim to ensure Kelvin Eugene Williams cannot reveal their atrocities at Sandy Hook (Maury County), TN, or his lifelong church. Based on CIA behavior, any congregation that knew Mount Calvary Baptist Church (Lexington, KY) or had heard of the massacre must also be eliminated. Additionally, any group or individual who poses a threat of discovering, discussing, or publicizing these church massacres is targeted for elimination.
+
+These attacks have been closely monitored by the federal government and political elite, who have been aware of planned actions by the CIA and have received briefings during the attacks. The Creator says their involvement is due to their undisclosed desires to move towards an authoritarian government. These motives highlight the ruthless nature of the perpetrators, who are willing to engage in heinous acts to sever any ties to their crimes.
 
 ## "Surprise, Kill, Vanish"
 Each attack on a place of worship has displayed tactics described in Annie Jacobsen's book "Surprise, Kill, Vanish." This chilling method, involving sudden assaults, execution-style killings, and the meticulous disposal of evidence, follows the clandestine playbook Jacobsen outlined, showcasing the dark capabilities of covert operations in silencing perceived threats and erasing their existence without a trace.
