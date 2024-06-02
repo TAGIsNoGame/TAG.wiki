@@ -44,7 +44,7 @@ The targeted churches include:
 
 # Response to TAG
 ## The Creator
-The Creator, known as the Alpha & Omega and the Great "I Am," is the divine force behind the creation of life and the universe. Revered as Allah and God, He transcends religious boundaries, weaving His presence into every major faith to emphasize the sanctity and protection of life as the highest priority. The Creator's involvement highlights the universal values of compassion and respect for all living beings, regardless of doctrinal differences.
+The Creator, known as the Alpha & the Omega and the Great "I Am," is the divine force behind the creation of life and the universe. Revered as Allah and God, He transcends religious boundaries, weaving His presence into every major faith to emphasize the sanctity and protection of life as the highest priority. The Creator's involvement highlights the universal values of compassion and respect for all living beings, regardless of doctrinal differences.
 
 Importantly, the Creator does not concern Himself with many things often attributed to Him, and His views on matters such as religion, governments, control, homosexuality, and drugs may surprise many. He places the utmost importance on life itself. Had the government attacked any public venue in the manner they have targeted places of worship, the Creator would have undoubtedly responded.
 
