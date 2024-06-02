@@ -1,8 +1,8 @@
-### Tactic Description: Cellular Communication Interception and Local Dispatch Procedures Diversion during Covert Operations
+### Tactic Description: Disabling Access to 911 / Cellular Communication Interception and Local Dispatch Procedures Diversion during Covert Operations
 
 #### Overview
 
-The CIA and FBI utilized a dual-faceted approach to intercept communications to emergency numbers and prevent a local emergency response during a covert operation in the targeted area. This involved sophisticated interception of mobile and landline communications and diversion from the Public Safety Answering Point’s (PSAP) established call handling and dispatching procedures, ensuring complete operational secrecy and manipulation of emergency responses.
+The CIA and FBI utilized a dual-faceted approach to intercept communications to emergency numbers (eg. 911) and prevent a local emergency response during a covert operation in the targeted area. This involved sophisticated interception of mobile and landline communications and diversion from the Public Safety Answering Point’s (PSAP) established call handling and dispatching procedures, ensuring complete operational secrecy and manipulation of emergency responses.
 
 #### Components
 
