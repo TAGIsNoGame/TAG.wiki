@@ -16,6 +16,10 @@ The targeted places of worship include:
 - Hickory Valley Christian Church, Chattanooga, Tennessee
 - Calvary Baptist Church, Lexington, Kentucky
 
+## Tactics
+### "Surprise, Kill, Vanish"
+Each attack on a place of worship has displayed tactics described in Annie Jacobsen's book "Surprise, Kill, Vanish." This chilling method, involving sudden assaults, execution-style killings, and the meticulous disposal of evidence, follows the clandestine playbook Jacobsen outlined, showcasing the dark capabilities of covert operations in silencing perceived threats and erasing their existence without a trace.
+
 ## Motivation 
 Some apparent motives behind all the attacks are to eliminate individuals who have knowledge of Kelvin Eugene Williams or his family, especially Patricia Ann Crawley-Rogers Williams. The CIA and federal government aim to ensure Kelvin Eugene Williams cannot reveal their atrocities at Sandy Hook (Maury County), TN, or his lifelong church. Based on CIA behavior, any congregation that knew Mount Calvary Baptist Church (Lexington, KY) or had heard of the massacre must also be eliminated. Additionally, any group or individual who poses a threat of discovering, discussing, or publicizing these church massacres is targeted for elimination.
 
