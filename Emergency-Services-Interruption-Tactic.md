@@ -11,7 +11,7 @@ The CIA and FBI utilized a dual-faceted approach to intercept communications to 
    - **Description**: A Cell on Wheels disguised as a regular passenger vehicle, equipped to intercept mobile phone signals within a specified target area.
    - **Function**: 
      - Caused all mobile phones in the target area to connect to the CoW which has no connection or backhaul to a legitimate Mobile Network Operator/Service Provider. 
-     - Configured to redirect calls to emergency numbers, especially those to 911, to a team of CIA operatives posing as 911 dispatchers.
+     - Configured to redirect calls to emergency numbers, especially those to 911, to a team of CIA operatives posing as 911 dispatchers. Access to other dialed numbers and the Internet are blocked. 
      - The CIA operatives take information and assure callers  first responders are en-route. No dispatch is performed, sole purpose is to prevent individuals under assault from forming an organized resistance. 
 
 2. **Memorandum for Local Dispatch Procedures Diversion**
