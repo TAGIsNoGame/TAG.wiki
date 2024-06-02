@@ -24,6 +24,17 @@ The devastation wrought by TAG reverberated across the nation, leaving behind a 
 **TAG-POW:**
 TAG-POW, short for "The American Genocide - Places of Worship," encapsulates the systematic targeting of congregations in places of worship during the atrocities unleashed by TAG. From Mount Calvary Baptist Church to Hickory Valley Christian Church, churches became the primary battlegrounds in the war against Spark, bearing witness to the darkest depths of human depravity fueled by corporate greed and political manipulation.
 
+The targeted churches include:
+
+1. [[Mount Calvary Baptist Church|]] (Lexington, Kentucky)
+2. [[House of God (Broadway)|]] (Lexington, Kentucky)
+3. [[House of God (Georgetown Street)|]] (Lexington, Kentucky)
+4. [[Lexington Bethel Baptist Church|]] (Lexington, Kentucky)
+5. [[Mount Zion Baptist Church|]] (Versailles, Kentucky)
+6. [[Calvary Baptist Church|]] (Lexington, Kentucky)
+7. [[Hickory Valley Christian Church|]] (Chattanooga, Tennessee)
+
+
 # Response to TAG
 ## The Creator
 The Creator, known as the Alpha & Omega and the Great "I Am," is the divine force behind the creation of life and the universe. Revered as Allah and God, He transcends religious boundaries, weaving His presence into every major faith to emphasize the sanctity and protection of life as the highest priority. The Creator's involvement highlights the universal values of compassion and respect for all living beings, regardless of doctrinal differences.
