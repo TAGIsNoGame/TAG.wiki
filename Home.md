@@ -10,12 +10,12 @@ In response to the alarming rise in attacks on places of worship, the TAG-POW in
 
 The targeted churches include:
 
-1. Mount Calvary Baptist Church (Lexington, Kentucky)
-2. House of God (Broadway) (Lexington, Kentucky)
-3. House of God (Georgetown Street) (Lexington, Kentucky)
-4. Lexington Bethel Baptist Church (Lexington, Kentucky)
-5. Mount Zion Baptist Church (Versailles, Kentucky)
-6. Calvary Baptist Church (Lexington, Kentucky)
-7. Hickory Valley Christian Church (Chattanooga, Tennessee)
+1. [[Mount Calvary Baptist Church|]] (Lexington, Kentucky)
+2. [[House of God (Broadway)|]] (Lexington, Kentucky)
+3. [[House of God (Georgetown Street)|]] (Lexington, Kentucky)
+4. [[Lexington Bethel Baptist Church|]] (Lexington, Kentucky)
+5. [[Mount Zion Baptist Church|]] (Versailles, Kentucky)
+6. [[Calvary Baptist Church|]] (Lexington, Kentucky)
+7. [[Hickory Valley Christian Church|]] (Chattanooga, Tennessee)
 
 These churches, once beacons of faith and pillars of their communities, have tragically become symbols of senseless violence and loss.
