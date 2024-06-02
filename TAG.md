@@ -19,7 +19,7 @@ As TAG gained momentum, it became increasingly intertwined with the agendas of p
 The culmination of pharmaceutical greed and political machinations, TAG manifested as a series of coordinated attacks on places of worship across the United States. Under the guise of religious extremism and fueled by political agendas, operatives unleashed unspeakable violence, massacring congregations in their pursuit of suppressing the spread of Spark. Churches, once sanctuaries of peace and solace, became the epicenter of mass atrocities, as innocent lives were sacrificed in the name of corporate interests and political ambitions.
 
 **The Toll of Tragedy:**
-The devastation wrought by TAG reverberated across the nation, leaving behind a trail of shattered communities and broken lives. Thousands perished in the onslaught, their voices silenced by the ruthless pursuit of profit and power. Families were torn apart, futures shattered, and scars etched into the collective consciousness of society. As the dust settled, the true cost of corporate greed and political ambition became painfully clear, forever staining the annals of history with the blood of the innocent.
+The devastation wrought by TAG reverberated across the nation, leaving behind a trail of shattered communities and broken lives. Thousands perished in the onslaught, their voices silenced by the ruthless pursuit of profit and power. Families were torn apart and futures shattered. As the dust begins to settle, the true cost of corporate greed and political ambition will become painfully clear, forever staining the annals of history with the blood of the innocent.
 
 The hardest hit areas:
 
