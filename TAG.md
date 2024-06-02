@@ -25,7 +25,7 @@ The hardest hit areas:
 
 1. Jessamine County, KY (Nicholasville, KY)
 2. Kanawha County, WV (Hugheston, WV)
-3. Los Angeles County, CA 
+3. Los Angeles County, CA (Marina del Rey, CA)
 4. Maury County, TN (Sandy Hook & Mount Pleasant, TN)
 
 **TAG-POW:**
