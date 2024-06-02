@@ -21,6 +21,13 @@ The culmination of pharmaceutical greed and political machinations, TAG manifest
 **The Toll of Tragedy:**
 The devastation wrought by TAG reverberated across the nation, leaving behind a trail of shattered communities and broken lives. Thousands perished in the onslaught, their voices silenced by the ruthless pursuit of profit and power. Families were torn apart, futures shattered, and scars etched into the collective consciousness of society. As the dust settled, the true cost of corporate greed and political ambition became painfully clear, forever staining the annals of history with the blood of the innocent.
 
+The hardest hit areas:
+
+1. Jessamine County, KY (Nicholasville, KY)
+2. Kanawha County, WV (Hugheston, WV)
+3. Los Angeles County, CA 
+4. Maury County, TN (Sandy Hook & Mount Pleasant, TN)
+
 **TAG-POW:**
 TAG-POW, short for "The American Genocide - Places of Worship," encapsulates the systematic targeting of congregations in places of worship during the atrocities unleashed by TAG. From Mount Calvary Baptist Church to Hickory Valley Christian Church, churches became the primary battlegrounds in the war against Spark, bearing witness to the darkest depths of human depravity fueled by corporate greed and political manipulation.
 
