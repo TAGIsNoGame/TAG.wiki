@@ -82,7 +82,8 @@ You can rest assured that this scenario is entirely hypothetical because if it w
 [[They killed the dream of America|TAGPOW]]
 ***
 > [!IMPORTANT]
-> What follows is not hypothetical. This is the current situation. Links being added. 
+> What follows is not hypothetical. This is the current situation: The Systematic Elimination of Dissent in the Rise of Authoritarianism in the United States
+
 **The Systematic Elimination of Dissent in the Rise of Authoritarianism in the United States**
 
 To implement authoritarianism in the United States, an authoritarian regime would necessitate the systematic elimination of individuals and groups capable of threatening or resisting its power. This process would involve a multi-faceted approach targeting various segments of society, ensuring that potential sources of opposition are neutralized (see: [[TAGPOW|]]) or co-opted (see: [[Mount Calvary Missionary Baptist Church, Inc.|]])
