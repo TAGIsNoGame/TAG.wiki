@@ -4,9 +4,9 @@ Authoritarianism is a political system characterized by the concentration of pow
 
 Fascist regimes represent a particularly extreme form of authoritarianism, characterized by the glorification of the state, militarism, and the suppression of perceived enemies. Rooted in ultra-nationalism and often led by charismatic leaders, fascist governments seek to exert total control over society, often through propaganda, censorship, and state violence. They promote a cult of personality around the leader, manipulate public opinion through propaganda, and employ scapegoating tactics to rally support and deflect blame. Fascist regimes typically prioritize the interests of the state and the ruling elite over the rights and welfare of the general population, leading to widespread oppression, discrimination, and human rights abuses.
 
-# The Rise of Fascism in America: The Donald J. Trump Scenario
+# The Rise of Fascism in America: The Donald J. Trump Hypothetical Situation 
 ## Introduction
-In this hypothetical scenario, we explore an alternate reality where Donald J. Trump, former President of the United States, rises to power as the leader of a fascist regime. This essay examines the methods used to establish and maintain authoritarian control, the impacts on American society, and the eventual consequences for both the nation and the world.
+In this hypothetical, we explore the reality where Donald J. Trump, former President of the United States, rises to power as the leader of a fascist regime. This essay examines the methods used to establish and maintain authoritarian control, the impacts on American society, and the eventual consequences for both the nation and the world.
 
 ## Establishing the Regime
 
@@ -81,6 +81,8 @@ You can rest assured that this scenario is entirely hypothetical because if it w
 [[America, You're in danger girl!|TAGPOW]]
 [[They killed the dream of America|TAGPOW]]
 ***
+> [!IMPORTANT]
+> What follows is not hypothetical. This is the current situation. Links being added. 
 **The Systematic Elimination of Dissent in the Rise of Authoritarianism in the United States**
 
 To implement authoritarianism in the United States, an authoritarian regime would necessitate the systematic elimination of individuals and groups capable of threatening or resisting its power. This process would involve a multi-faceted approach targeting various segments of society, ensuring that potential sources of opposition are neutralized (see: [[TAGPOW|]]) or co-opted (see: [[Mount Calvary Missionary Baptist Church, Inc.|]])
@@ -92,7 +94,7 @@ To implement authoritarianism in the United States, an authoritarian regime woul
    Controlling the narrative is crucial for any authoritarian regime. Independent media outlets and journalists, who play a key role in exposing government malfeasance and mobilizing public opinion, would be primary targets. The regime would employ tactics such as censorship, intimidation, and the spreading of propaganda to stifle dissenting voices. Journalists might face harassment, legal action, or violence, creating an environment of fear that discourages investigative reporting and critical commentary.
 
 3. **Neutralizing Civil Society**:
-   Civil society organizations, including non-profits, advocacy groups, and community organizations, often serve as hubs for resistance. An authoritarian regime would seek to co-opt, undermine, or dismantle these groups. This might involve restrictive laws regulating non-governmental organizations, financial constraints, or direct infiltration and sabotage. Leaders and activists within these organizations could face harassment, imprisonment, or worse, to deter their activities and dismantle networks of opposition.
+   Civil society organizations, including non-profits, advocacy groups, and community organizations, often serve as hubs for resistance. An authoritarian regime would seek to co-opt, undermine, or dismantle these groups. This might involve restrictive laws regulating non-governmental organizations, financial constraints, or direct infiltration (see [[Hypnos Infiltration Tactic|]]) and sabotage. Leaders and activists within these organizations could face harassment, imprisonment, or worse, to deter their activities and dismantle networks of opposition.
 
 4. **Co-opting or Repressing the Judiciary**:
    An independent judiciary is a cornerstone of democratic checks and balances. Authoritarian regimes seek to undermine judicial independence by appointing loyalists to key judicial positions, exerting pressure on judges, and undermining the rule of law. By ensuring that the judiciary cannot serve as a check on executive power, the regime can more easily implement repressive measures and stifle legal challenges to its authority.
